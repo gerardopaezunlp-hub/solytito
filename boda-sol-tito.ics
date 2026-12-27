@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sol y Tito//Invitacion//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Argentina/Buenos_Aires
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:boda-sol-tito-20270306@solytito
+DTSTAMP:20261227T193000Z
+SEQUENCE:3
+DTSTART;TZID=America/Argentina/Buenos_Aires:20270306T190000
+DTEND;TZID=America/Argentina/Buenos_Aires:20270307T030000
+SUMMARY:Casamiento de Sol y Tito
+LOCATION:Casona Pérez\, Camino Centenario 7019 (e/ 461 F y 462)\, City Bell\, La Plata
+DESCRIPTION:Bienvenida 19:00 h · Ceremonia 19:20 h (puntual). Dress code: elegante sport.
+URL:https://gerardopaezunlp-hub.github.io/solytito/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Mañana es el casamiento de Sol y Tito
+END:VALARM
+END:VEVENT
+END:VCALENDAR
